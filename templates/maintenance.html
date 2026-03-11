@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='maintenance.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300&display=swap" rel="stylesheet">
+
+
+
+    <title>Maintenance</title>
+</head>
+<!--NAVIGATION-->
+<a href="{{ url_for('index') }}">
+<h1 class="dashboard-title">Dashboard</h1>
+</a>
+    <a href="{{ url_for('mail') }}">
+    <h2 class="mail">Mail</h2>
+    </a>
+
+
+    <a href="{{ url_for('archive') }}">
+    <h3 class="archive">Archive</h3>
+    </a>
+    
+    <a href="{{ url_for('maintenance') }}">
+    <h4 class="maintenance">Maintenance</h4>
+    </a>
+  </div>
+
+  <div class="divider"></div>
+  <div class="panel"></div>
+
+ 
+<!--END NAVIGATION-->
+
+<body class="body">
+    <div class="dashboard"></div>
+    <div class = "preventive">
+        <h1 class="preventivetitle">Preventive Maintenance Plan</h1>
+        <div class="divider"></div>
+
+        
+    </div>
+
+    <!--GREY BUTTONS-->
+    <a href="{{ url_for('maintenance_ve') }}">
+    <div class="ve">
+        <h1 class="vetitle">Vehicle/Equipment</h1>
+    </div>
+    </a>
+
+    <a href="{{ url_for('Maintenance_mc') }}">
+    <div class="mc">
+        <h1 class="mctitle">Masonry Carpentry</h1>
+    </div>
+    </a>
+    <a href="{{ url_for('Maintenance_el') }}">
+        <div class="el">
+            <h1 class="eltitle">Electrical</h1>
+
+        </div>
+    </a>
+
+    <a href="{{ url_for('Maintenance_pl') }}">
+    <div class="pl">
+        <h1 class="pltitle">Plumbing</h1>
+
+    </div>
+    </a>
+
+    <a href="{{ url_for('Maintenance_ac') }}">
+    <div class = "ac">
+        <h1 class="actitle">Air conditioning</h1>
+    </div>
+    </a>
+
+    
+    <!--GREY BUTTONS END-->
+
+    <!--SEARCH BAR-->
+
+    <div class="search-container">
+    <input type="search" placeholder="Search something..." class="search-input" id="searchInput">
+    <button class="search-btn" id="searchBtn">🔍</button>
+    <ul class="suggestions" id="suggestionsList"></ul>
+</div>
+
+   <!-- Suggestion dropdown -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+
+     <!--ICONS-->
+<img class = "cloud" src="{{ url_for('static', filename='images/cloud-arrow-down-svgrepo-com.svg') }}" 
+     alt="Cloud Download Icon" width="45" height="40">
+<img class ="mailicon" src="{{ url_for('static', filename='images/mail-alt-svgrepo-com.svg') }}" 
+     alt="Mail Icon" width="50" height="50">
+<img class = "dashicon" src="{{ url_for('static', filename='images/dashboard-svgrepo-com.svg') }}" 
+     alt="Dashboard Icon" width="50" height="50">
+<img class = "maintenanceicon" src="{{ url_for('static', filename='images/host-maintenance-svgrepo-com.svg') }}" 
+       alt="Maintenance Icon" width="45" height="40">
+
+
+
+<img class = "logo" src="{{ url_for('static', filename='images/LOGO.jpg') }}" 
+     alt="Logo" width="100" height="100">
+
+    
+</body>
+</html>

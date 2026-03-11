@@ -1,0 +1,609 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* NAVIGATION BAR */
+body {
+  background-color: rgb(255, 255, 255);
+  font-family: "Mitr", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+
+
+
+
+/* Inner panel (light blue rounded rectangle) */
+.panel {
+  position: absolute;
+  top: 130px;
+  left: 340px;
+  width: 1540px;
+  height: 870px;
+  background-color: #dee9ef;
+  border-radius: 20px;
+}
+
+/*OVERDUE SETTINGS BOX*/
+
+.overdue-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block; /* ensures the <a> wraps the block properly */
+}
+
+.overdue-tasks {
+    position: absolute;
+    top: 149px;
+    left: 356px;
+    width: 190px;
+    height: 200px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    cursor: pointer;       /* shows pointer on hover */
+    transition: transform 0.2s, box-shadow 0.2s;
+        /* ensures text color is inherited */
+}
+
+.overdue-tasks:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+a {
+    color: black;          /* kulay ng link */
+    text-decoration: none; /* tanggal underline kung gusto */
+}
+
+.overdue-title {
+    position: relative;
+    font-family: oswald, sans-serif;
+    font-weight: 500;
+    top: 20px;
+    left: 35px;
+}
+
+/*WORK OVERVIEW SETTINGS BOX*/
+
+.workoveriew {
+  position: absolute;
+  top: 370px;
+  left: 356px;
+  width: 616px;
+  height: 260px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.headerArchive{
+    position: absolute;
+    top: 10px;
+    left: 25px;
+    font-family: oswald, sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    
+}
+
+.dividerArchive {
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    width: 580px;
+    height: 1px;
+    background-color: #646363;
+    opacity: 0.3;
+}
+
+.date1{
+    position: absolute;
+    top: 65px;
+    left: 25px;
+    font-family: oswald, sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.task1{
+    position: absolute;
+    top: 65px;
+    left: 275px;
+    font-family: oswald, sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+.worker{
+    
+    position: absolute;
+    top: 65px;
+    left: 525px;
+    font-family: oswald, sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+.alertnotif{
+
+    position: absolute;
+    top: 130px;
+    left: 30px;
+    font-family: poppins, sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    opacity: 0.7;
+
+}
+
+
+
+/* CALENDAR SETTINGS BOX*/
+.profile {
+    position: absolute;
+    top: 149px;
+    left: 570px;
+    width: 190px;
+    height: 200px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    cursor: pointer; /* shows pointer on hover */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.profile:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.profiletitle {
+    position: relative;
+    font-family: oswald, sans-serif;
+    font-weight: 500;
+    top: 20px;
+    left: 70px; /* adjusted for better alignment like overdue-title */
+}
+/* CALENDAR SETTINGS BOX*/
+
+/* TRACKER SETTINGS BOX*/
+.tracker {
+    position: absolute;
+    top: 149px;
+    left: 784px;
+    width: 190px;
+    height: 200px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    cursor: pointer; /* interactive pointer */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tracker:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.trackertitle {
+    position: relative;
+    font-family: oswald, sans-serif;
+    font-weight: 500;
+    top: 20px;
+    left: 65px; /* adjust for better alignment like overdue-title */
+}
+
+/* NOTIFICATION SETTINGS BOX*/
+
+.notificationcontainer {
+    position: absolute;
+  top: 650px;
+  left: 356px;
+  width: 620px;
+  height: 330px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.notificationtitle{
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    font-family: oswald, sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    
+}
+
+.notificationalert{
+    position: absolute;
+    top: 100px;
+    left: 25px;
+    font-family: poppins, sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    opacity: 0.7;
+}
+
+.dividerNotification {
+    position: absolute;
+    top: 70px;
+    left: 20px;
+    width: 580px;
+    height: 1px;
+    background-color: #646363;
+    opacity: 0.3;
+}
+/* MINI VIEW SETTINGS BOX-------------------------------------*/
+.miniview {
+  position: absolute;
+  top: 149px;
+  left: 998px;
+  width: 850px;
+  height: 830px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.agenda {
+    position: absolute;
+    top: 20px;
+    left: 340px;
+    width: 480px;
+    height: 440px;
+    background-color: #e4e4e4;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.agendatitle {
+    position: relative;
+    font-family: oswald, sans-serif;
+    font-weight: 900;
+    top: 10px;
+    left: 205px;
+}
+
+.agendacontent {
+    position: relative;
+    font-family: poppins, sans-serif;
+    font-weight: 400;
+    top: 50px;
+    left: 25px;
+    font-size: 18px;
+    opacity: 0.7;
+}
+
+.remarks {
+    position: absolute;
+    top: 480px;
+    left: 20px;
+    width: 800px;
+    height: 330px;
+    background-color: #e4e4e4;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.remarkstitle {
+    position: relative;
+    font-family: oswald, sans-serif;
+    font-weight: 900;
+    top: 10px;
+    left: 25px;
+}
+
+.remarkscontent {
+    position: relative;
+    font-family: poppins, sans-serif;
+    font-weight: 400;
+    top: 50px;
+    left: 25px;
+    font-size: 18px;
+    opacity: 0.7;
+}
+
+
+/* MINI VIEW SETTINGS BOX-------------------------------------*/
+
+/* SEARCHBAR*/
+.search-container {
+  display: flex;
+  align-items: center;
+  width: 300px;            /* adjust as needed */
+  margin: 0 auto;          /* center horizontally, if desired */
+  position: absolute;
+  top: -403px;
+  left: -467px;
+}
+
+.search-input {
+  flex-grow: 1;
+  padding: 8px 12px;
+  padding-right: 40px;     /* space for button */
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.search-btn {
+  position: absolute;
+  right: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+.search-container {
+    display: flex;
+    align-items: center;
+    width: 300px;
+    margin: 0 auto;
+    position: relative; /* relative para ang suggestions ay absolute sa loob nito */
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 8px 12px;
+    padding-right: 40px; /* space for button */
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+    outline: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.search-btn {
+    position: absolute;
+    right: 2px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+.suggestions {
+    position: absolute;
+    top: 100%;  /* right below the input */
+    left: 0;
+    width: 400px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    list-style: none;
+    padding: 5px 0;
+    margin: 5px 0 0 0;
+    display: none;
+    z-index: 100;
+    opacity: 0.95;
+    font-family: "Mitr", sans-serif;
+    opacity: 0.9;
+}
+
+.suggestions li {
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.suggestions li:hover {
+    background: #f2f2f2;
+}
+
+
+
+/* end of searchbar */
+
+/* NAVIGATION AREA */
+.dashboard-title {
+  position: absolute;
+  top: 200px;
+  left: 136px;
+  font-size: 28px;
+  font-weight: 300;
+  font-family: oswald, sans-serif;
+  transition: all 0.3s ease; /* smooth effect */
+}
+
+/* Hover effect */
+.dashboard-title:hover {
+  color: #007BFF;      /* changes text color on hover */
+  transform: scale(1.05); /* slightly grows */
+  cursor: pointer;      /* shows pointer cursor */
+}
+
+.mail,
+.archive,
+.maintenance {
+  position: absolute;
+  left: 136px;
+  font-size: 30px;
+  font-weight: 300;
+  font-family: oswald, sans-serif;
+  transition: all 0.3s ease; /* smooth hover effect */
+}
+
+/* Specific top positions */
+.mail { top: 280px; }
+.archive { top: 360px; }
+.maintenance { top: 440px; }
+
+/* Hover effect */
+.mail:hover,
+.archive:hover,
+.maintenance:hover {
+  color: #007BFF;         /* change text color */
+  transform: scale(1.05); /* slightly enlarge */
+  cursor: pointer;         /* pointer cursor */
+}
+
+.divider {
+  position: absolute;
+  top: 530px;
+  left: -10px;
+  width: 350px;
+  height: 1px;
+  background-color: #757575;
+  opacity: 0.5;
+}
+
+/* ICONS */
+
+.cloud {
+  position: absolute;
+  top: 365px;
+  left: 70px;
+  
+}
+
+.mailicon {
+  position: absolute;
+  top: 280px;
+  left: 65px;
+  
+}
+
+.dashicon {
+  position: absolute;
+  top: 200px;
+  left: 65px;
+  
+}
+
+.maintenanceicon {
+  position: absolute;
+  top: 445px;
+  left: 73px;
+  
+}
+
+.usericon {
+  position: absolute;
+  top: 233px;
+  left: 632px;
+  
+}
+
+.overdueicon {
+  position: absolute;
+  top: 234px;
+  left: 415px;
+  
+}
+
+.trackericon {
+  position: absolute;
+  top: 233px;
+  left: 846px;
+  
+}
+
+.logo {
+  position: absolute;
+  top: 40px;
+  left: 105px;
+  
+}
+
+/* CALENDAR APP SETTINGS ----------------------------------------------------*/
+.calendar {
+    position: absolute;      /* para gumana ang top/left */
+    top: 170px;              /* adjust depende sa layout mo */
+    left: 1020px;             /* adjust depende sa layout mo */
+    width: 300px;
+    height: 440px;
+    padding: 20px;
+    background-color: #c9c9c9;
+    border-radius: 10px;
+    overflow: hidden;
+    color: rgb(255, 255, 255);
+    z-index: 10;             /* mas mataas sa ibang containers */
+    /* transition removed since no hover */
+    opacity: 1;
+}
+
+/* Calendar header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.btn {
+    cursor: pointer;
+}
+
+/* Month-Year display */
+#month-year {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Weekdays and Days grid */
+.weekdays, .days {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.days {
+    height: 210px;
+}
+
+/* Each day box */
+.weekdays div, .days div {
+    width: 14.28%; /* 7 columns */
+    text-align: center;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+
+/* Hover & Today highlight on days */
+.days div {
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.days div:hover {
+    background-color: white;
+    color: rgb(0, 0, 0);
+}
+
+.days .today {
+    background-color: rgb(153, 153, 153);
+    color: white;
+}
+
+.days .fade {
+    color: #757575;
+}
+
+
+
+
+

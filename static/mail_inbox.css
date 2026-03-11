@@ -1,0 +1,491 @@
+body {
+  background-color: rgb(255, 255, 255);
+  font-family: "Mitr", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+
+a {
+  text-decoration: none;     /* tanggal underline */
+  color: inherit;            /* gamitin color ng parent / container */
+}
+
+
+/* SEARCHBAR*/
+.search-container {
+  display: flex;
+  align-items: center;
+  width: 300px;            /* adjust as needed */
+  margin: 0 auto;          /* center horizontally, if desired */
+  position: absolute;
+  top: -411px;
+  left: -458px;
+}
+
+.search-input {
+  flex-grow: 1;
+  padding: 8px 12px;
+  padding-right: 40px;     /* space for button */
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.search-btn {
+  position: absolute;
+  right: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+.search-container {
+    display: flex;
+    align-items: center;
+    width: 300px;
+    margin: 0 auto;
+    position: relative; /* relative para ang suggestions ay absolute sa loob nito */
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 8px 12px;
+    padding-right: 40px; /* space for button */
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+    outline: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.search-btn {
+    position: absolute;
+    right: 2px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+.suggestions {
+    position: absolute;
+    top: 100%;  /* right below the input */
+    left: 0;
+    width: 400px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    list-style: none;
+    padding: 5px 0;
+    margin: 5px 0 0 0;
+    display: none;
+    z-index: 100;
+    opacity: 0.95;
+    font-family: "Mitr", sans-serif;
+    opacity: 0.9;
+}
+
+.suggestions li {
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.suggestions li:hover {
+    background: #f2f2f2;
+}
+
+
+
+/* Inner panel (light blue rounded rectangle) */
+.dashboard {
+  position: absolute;
+  top: 130px;
+  left: 340px;
+  width: 1540px;
+  height: 870px;
+  background-color: #dee9ef;
+  border-radius: 20px;
+}
+
+/* NAVIGATION AREA --------------------------------------------------------------------*/
+.dashboard-title {
+  position: absolute;
+  top: 181px;
+  left: 136px;
+  font-size: 28px;
+  font-weight: 300;
+  font-family: oswald, sans-serif;
+  transition: all 0.3s ease; /* smooth effect */
+}
+
+/* Hover effect */
+.dashboard-title:hover {
+  color: #007BFF;      /* changes text color on hover */
+  transform: scale(1.05); /* slightly grows */
+  cursor: pointer;      /* shows pointer cursor */
+}
+
+.mail,
+.archive,
+.maintenance {
+  position: absolute;
+  left: 136px;
+  font-size: 30px;
+  font-weight: 300;
+  font-family: oswald, sans-serif;
+  transition: all 0.3s ease; /* smooth hover effect */
+  
+}
+
+/* Specific top positions */
+.mail { top: 255px; }
+.archive { top: 330px; }
+.maintenance { top: 400px; }
+
+/* Hover effect */
+.mail:hover,
+.archive:hover,
+.maintenance:hover {
+  color: #007BFF;         /* change text color */
+  transform: scale(1.05); /* slightly enlarge */
+  cursor: pointer;         /* pointer cursor */
+}
+
+.divider {
+  position: absolute;
+  top: 530px;
+  left: -10px;
+  width: 350px;
+  height: 1px;
+  background-color: #818181;
+  opacity: 0.5;
+}
+
+/* NAVIGATION AREA --------------------------------------------------------------------*/
+
+/* ICONS ---------------------------------*/
+.cloud {
+  position: absolute;
+  top: 365px;
+  left: 70px;
+  
+}
+
+.mailicon {
+  position: absolute;
+  top: 280px;
+  left: 65px;
+  
+}
+
+.dashicon {
+  position: absolute;
+  top: 200px;
+  left: 65px;
+  
+}
+
+.maintenanceicon {
+  position: absolute;
+  top: 445px;
+  left: 73px;
+  
+}
+
+
+.logo {
+  position: absolute;
+  top: 40px;
+  left: 105px;
+  
+}
+
+/* MAIL CONTENT SECTION ---------------------------------*/
+.mailcontent {
+  position: absolute;
+  top: 140px;
+  left: 573px;
+  width: 1290px;
+  height: 840px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+  border: #cbd0dd 2px solid;
+}
+
+.mailalert {
+  position: absolute;
+  top: 380px;
+  left: 520px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  color: #818181;
+}
+
+
+/*MAIL NAVIGATION SECTION ---------------------------------*/
+
+.mailnav {
+  position: absolute;
+  top: 130px;
+  left: 340px;
+  width: 203px;
+  height: 864px;
+  background-color: #e3ebf5;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+  border: #d8dbe2 2px solid;
+}
+
+.compose {
+  color: #ffffff;
+  background-color: #bcd0e6;
+  padding: 10px 20px;
+  border-radius: 21px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: absolute;
+  top: 25px;
+  left: 18px;
+  height: 25px;
+  width: 140px;
+  border: 2px solid transparent;
+}
+
+.compose:hover {
+  background-color: transparent;
+  border: 2px solid #8faac7;
+  color: #8faac7;
+  transform: scale(1.03);
+}
+
+/* when clicked or “active” */
+.compose.active {
+  background-color: transparent;
+  border: 2px solid #8faac7;
+  color: #8faac7;
+  transform: scale(1.03);
+}
+
+.composetext {
+  position: absolute;
+  top: 25px;
+  left: 32px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #3e6b8a;
+  transition: color 0.3s ease;
+}
+
+.compose:hover + .composetext,
+.compose.active + .composetext {
+  color: #8faac7;
+}
+
+.divider2 {
+  position: absolute;
+  top: 90px;
+  left: 0px;
+  width: 220px;
+  height: 1px;
+  background-color: #818181;
+  opacity: 0.5;
+}
+
+.inbox {
+  position: absolute;
+  top: -296px;
+  left: 85px;
+  height: 25px;
+  width: 95px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  color: #0c0c0c;
+  font-size: 25px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+  text-decoration: none;
+  position: relative;
+}
+
+/* animated underline for inbox text */
+.inbox::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #8faac7;
+  transition: width 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+
+.inbox:hover {
+  color: #8faac7;
+}
+
+.inbox:hover::after {
+  width: 100%;
+  opacity: 1;
+}
+
+.sent {
+  position: absolute;
+  top: -222px;
+  left: 18px;
+  height: 28px;
+  width: 95px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  color: #0c0c0c;
+  font-size: 25px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+  text-decoration: none;
+  position: relative;
+}
+
+/* animated underline */
+.sent::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #8faac7;
+  transition: width 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+
+/* hover effect */
+.sent:hover {
+  color: #8faac7;
+}
+
+.sent:hover::after {
+  width: 100%;
+  opacity: 1;
+}
+
+.trash {
+  position: absolute;
+  top: -145px;
+  left: -77px;
+  height: 25px;
+  width: 95px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  color: #0c0c0c;
+  font-size: 25px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+  text-decoration: none;
+  position: relative;
+}
+
+/* animated underline */
+.trash::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #8faac7;
+  transition: width 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+
+/* hover effect */
+.trash:hover {
+  color: #8faac7;
+}
+.trash:hover::after {
+  width: 100%;
+  opacity: 1;
+}
+
+/* active underline */
+.inbox.active::after,
+.sent.active::after,
+.trash.active::after {
+  width: 100%;
+  opacity: 1;
+}
+
+.inbox.active,
+.sent.active,
+.trash.active {
+  color: #8faac7;
+}
+
+
+
+
+
+
+
+
+/* ICONS ---------------------------------*/
+
+.composeicon {
+  position: absolute;
+  top: 165px;
+  left: 500px;
+  
+}
+
+.inboxicon {
+  position: absolute;
+  top: 240px;
+  left: 370px;
+  
+}
+
+.senticon {
+  position: absolute;
+  top: 315px;
+  left: 370px;
+  
+}
+
+.trashicon {
+  position: absolute;
+  top: 390px;
+  left: 375px;
+  
+}
+
+

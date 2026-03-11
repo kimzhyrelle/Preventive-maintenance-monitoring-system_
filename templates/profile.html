@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='profile.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+
+    <title>Profile</title>
+</head>
+
+<body class="body">
+    <div class="dashboard"></div>
+
+    <div class = "profilepanel">
+        <h1 class="profilenotif">No user currently logged in.</h1>
+    </div>
+
+    <!--NAVIGATION-->
+<a href="{{ url_for('index') }}">
+<h1 class="dashboard-title">Dashboard</h1>
+</a>
+    <a href="{{ url_for('mail') }}">
+    <h2 class="mail">Mail</h2>
+    </a>
+
+
+    <a href="{{ url_for('archive') }}">
+    <h3 class="archive">Archive</h3>
+    </a>
+    
+    <a href="{{ url_for('maintenance') }}">
+    <h4 class="maintenance">Maintenance</h4>
+    </a>
+  </div>
+
+  <div class="divider"></div>
+  <div class="panel"></div>
+
+ 
+<!--END NAVIGATION-->
+
+
+    
+    <!--SEARCH BAR-->
+
+    <div class="search-container">
+    <input type="search" placeholder="Search something..." class="search-input" id="searchInput">
+    <button class="search-btn" id="searchBtn">🔍</button>
+    <ul class="suggestions" id="suggestionsList"></ul>
+</div>
+
+
+<!--ICONS-->
+<img class = "cloud" src="{{ url_for('static', filename='images/cloud-arrow-down-svgrepo-com.svg') }}" 
+     alt="Cloud Download Icon" width="45" height="40">
+<img class ="mailicon" src="{{ url_for('static', filename='images/mail-alt-svgrepo-com.svg') }}" 
+     alt="Mail Icon" width="50" height="50">
+<img class = "dashicon" src="{{ url_for('static', filename='images/dashboard-svgrepo-com.svg') }}" 
+     alt="Dashboard Icon" width="50" height="50">
+<img class = "maintenanceicon" src="{{ url_for('static', filename='images/host-maintenance-svgrepo-com.svg') }}" 
+       alt="Maintenance Icon" width="45" height="40">
+
+
+
+<img class = "logo" src="{{ url_for('static', filename='images/LOGO.jpg') }}" 
+     alt="Logo" width="100" height="100">
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+body {
+  background-color: rgb(255, 255, 255);
+  font-family: "Mitr", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+a {
+    color: black;          /* kulay ng link */
+    text-decoration: none; /* tanggal underline kung gusto */
+}
+/* SEARCHBAR*/
+.search-container {
+  display: flex;
+  align-items: center;
+  width: 300px;            /* adjust as needed */
+  margin: 0 auto;          /* center horizontally, if desired */
+  position: absolute;
+  top: -411px;
+  left: -458px;
+}
+
+.search-input {
+  flex-grow: 1;
+  padding: 8px 12px;
+  padding-right: 40px;     /* space for button */
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.search-btn {
+  position: absolute;
+  right: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+.search-container {
+    display: flex;
+    align-items: center;
+    width: 300px;
+    margin: 0 auto;
+    position: relative; /* relative para ang suggestions ay absolute sa loob nito */
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 8px 12px;
+    padding-right: 40px; /* space for button */
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+    outline: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.search-btn {
+    position: absolute;
+    right: 2px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+.suggestions {
+    position: absolute;
+    top: 100%;  /* right below the input */
+    left: 0;
+    width: 400px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    list-style: none;
+    padding: 5px 0;
+    margin: 5px 0 0 0;
+    display: none;
+    z-index: 100;
+    opacity: 0.95;
+    font-family: "Mitr", sans-serif;
+    opacity: 0.9;
+}
+
+.suggestions li {
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.suggestions li:hover {
+    background: #f2f2f2;
+}
+
+
+
+/* Inner panel (light blue rounded rectangle) */
+.dashboard {
+  position: absolute;
+  top: 130px;
+  left: 340px;
+  width: 1540px;
+  height: 870px;
+  background-color: #dee9ef;
+  border-radius: 20px;
+}
+
+/* NAVIGATION AREA --------------------------------------------------------------------*/
+.dashboard-title {
+  position: absolute;
+  top: 181px;
+  left: 136px;
+  font-size: 28px;
+  font-weight: 300;
+  font-family: oswald, sans-serif;
+  transition: all 0.3s ease; /* smooth effect */
+}
+
+/* Hover effect */
+.dashboard-title:hover {
+  color: #007BFF;      /* changes text color on hover */
+  transform: scale(1.05); /* slightly grows */
+  cursor: pointer;      /* shows pointer cursor */
+}
+
+.mail,
+.archive,
+.maintenance {
+  position: absolute;
+  left: 136px;
+  font-size: 30px;
+  font-weight: 300;
+  font-family: oswald, sans-serif;
+  transition: all 0.3s ease; /* smooth hover effect */
+  
+}
+
+/* Specific top positions */
+.mail { top: 255px; }
+.archive { top: 330px; }
+.maintenance { top: 400px; }
+
+/* Hover effect */
+.mail:hover,
+.archive:hover,
+.maintenance:hover {
+  color: #007BFF;         /* change text color */
+  transform: scale(1.05); /* slightly enlarge */
+  cursor: pointer;         /* pointer cursor */
+}
+
+.divider {
+  position: absolute;
+  top: 530px;
+  left: -10px;
+  width: 350px;
+  height: 1px;
+  background-color: #818181;
+  opacity: 0.5;
+}
+
+/* NAVIGATION AREA --------------------------------------------------------------------*/
+
+/* ICONS ---------------------------------*/
+.cloud {
+  position: absolute;
+  top: 365px;
+  left: 70px;
+  
+}
+
+.mailicon {
+  position: absolute;
+  top: 280px;
+  left: 65px;
+  
+}
+
+.dashicon {
+  position: absolute;
+  top: 200px;
+  left: 65px;
+  
+}
+
+.maintenanceicon {
+  position: absolute;
+  top: 445px;
+  left: 73px;
+  
+}
+
+
+.logo {
+  position: absolute;
+  top: 40px;
+  left: 105px;
+  
+}
+
+.profilepanel {
+  position: absolute;
+  top: 250px;
+  left: 600px;
+  width: 1000px;
+  height: 600px;
+  background-color: #ffffff;
+  border-radius: 20px;
+}
+
+.profilenotif {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  font-weight: 900;
+  font-family: poppins, sans-serif;
+  color: #8d8d8d;
+}
+
+/* ICONS ---------------------------------*/
